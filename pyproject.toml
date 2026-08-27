@@ -1,0 +1,18 @@
+[project]
+name = "pdf-merger"
+version = "1.0.0"
+description = "Applicazione desktop per unire file PDF"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==0.86.5",
+    "pypdf>=6.0.0",
+]
+ 
+[tool.flet]
+org = "com.gavella"
+product = "PDF Merger"
+company = "Gaetano Avella"
+copyright = "Copyright © 2026 Gaetano Avella"
+ 
+[tool.flet.app]
+path = "src"
